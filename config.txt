@@ -1,0 +1,6 @@
+# internal config
+
+main_api = api.nebula-labs.xyz
+
+# old system (deprecated)
+staging-api.nebula-labs.xyz/backup_v1
